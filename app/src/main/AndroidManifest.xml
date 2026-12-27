@@ -9,6 +9,8 @@
         <package android:name="com.facebook.katana"/>
         <package android:name="com.instagram.android"/>
         <package android:name="org.mozilla.firefox"/>
+        <package
+android:name="com.whatsapp"/>
     </queries>
     <application android:label="Escravo" android:icon="@drawable/icone">
         <activity android:name=".MainActivity" android:exported="true">
