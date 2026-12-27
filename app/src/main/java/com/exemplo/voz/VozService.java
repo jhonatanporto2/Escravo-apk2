@@ -17,8 +17,9 @@ public class VozService extends Service implements RecognitionListener {
     private static final String[][] COMANDOS = {
         {"youtube|you tube|iutube|iu tube|u tube", "com.google.android.youtube", "https://youtube.com"},
         {"facebook|face book|face|feice", "com.facebook.katana", "https://facebook.com"},
-        {"instagram|insta", "com.instagram.android", "https://instagram.com"},
-        {"firefox|fire fox|faiar fox|fox", "org.mozilla.firefox", "https://mozilla.org/firefox"}
+        {"instagram|insta gram |insta | ins ta", "com.instagram.android", "https://instagram.com"},
+        {"firefox|fire fox|faiar fox|fox", "org.mozilla.firefox", "https://mozilla.org/firefox"},
+        {"whatsapp|whats ap|uati zap|zip zop|zap|uatizap", "com.whatsapp", "https://whatsapp.com"}
     };
 
     private Model modelo;
